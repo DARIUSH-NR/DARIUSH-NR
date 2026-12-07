@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DARIUSH GAME ZONE</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+ background:#080b10;
+ color:white;
+ font-family:Arial,sans-serif;
+ line-height:1.7;
+}
+header{
+ padding:22px;
+ background:#101720;
+ border-bottom:1px solid #00f5d4;
+ text-align:center;
+}
+.logo{
+ font-size:27px;
+ font-weight:900;
+ color:#00f5d4;
+ letter-spacing:2px;
+}
+nav{margin-top:12px}
+nav a{
+ color:white;
+ text-decoration:none;
+ margin:12px;
+}
+.hero{
+ text-align:center;
+ padding:90px 20px;
+ background:radial-gradient(circle,#102b30,#080b10 70%);
+}
+.hero h1{
+ font-size:clamp(35px,7vw,65px);
+ color:#00f5d4;
+ text-shadow:0 0 20px #00f5d4;
+}
+.hero p{
+ color:#aaa;
+ margin:20px auto;
+ max-width:600px;
+}
+.btn{
+ display:inline-block;
+ padding:12px 25px;
+ border:1px solid #00f5d4;
+ color:#00f5d4;
+ border-radius:8px;
+ text-decoration:none;
+ margin-top:15px;
+}
+section{padding:55px 20px}
+h2{
+ text-align:center;
+ font-size:35px;
+ margin-bottom:30px;
+}
+h2 span{color:#00f5d4}
+.cards{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:20px;
+ max-width:1000px;
+ margin:auto;
+}
+.card{
+ background:#101720;
+ padding:30px;
+ border:1px solid #173b3a;
+ border-radius:15px;
+ text-align:center;
+ transition:.3s;
+}
+.card:hover{
+ transform:translateY(-8px);
+ border-color:#00f5d4;
+ box-shadow:0 0 20px #00f5d433;
+}
+.icon{font-size:55px}
+.card h3{color:#00f5d4;margin:12px}
+.card p{color:#aaa}
+.gaming{
+ text-align:center;
+ background:#111720;
+ border:1px solid #ff3cac;
+ border-radius:15px;
+ padding:35px;
+ max-width:900px;
+ margin:auto;
+}
+.gaming h2 span{color:#ff3cac}
+footer{
+ text-align:center;
+ padding:25px;
+ border-top:1px solid #00f5d4;
+ color:#aaa;
+}
+footer span{color:#00f5d4}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="logo">DARIUSH GAME ZONE</div>
+ <nav>
+  <a href="#home">Home</a>
+  <a href="#activities">Activities</a>
+  <a href="#gaming">Gaming</a>
+ </nav>
+</header>
+
+<div class="hero" id="home">
+ <h1>WELCOME TO<br>DARIUSH GAME ZONE</h1>
+ <p>
+ Je suis passionné de football et de jeux vidéo.
+ J'aime jouer à FIFA et Free Fire.
+ Je suis un gamer !
+ </p>
+ <a href="#activities" class="btn">Explore My World</a>
+</div>
+
+<section id="activities">
+ <h2>MY <span>ACTIVITIES</span></h2>
+ <div class="cards">
+
+  <div class="card">
+   <div class="icon">⚽</div>
+   <h3>FOOTBALL</h3>
+   <p>J'adore jouer au football avec mes amis et marquer des buts.</p>
+  </div>
+
+  <div class="card">
+   <div class="icon">🎮</div>
+   <h3>FIFA</h3>
+   <p>Mon jeu préféré ! J'aime choisir mon équipe et gagner des matchs.</p>
+  </div>
+
+  <div class="card">
+   <div class="icon">🔥</div>
+   <h3>FREE FIRE</h3>
+   <p>J'aime jouer à Free Fire, relever des défis et jouer en équipe.</p>
+  </div>
+
+  <div class="card">
+   <div class="icon">🏆</div>
+   <h3>GAMING</h3>
+   <p>Je suis un gamer passionné par les jeux vidéo et la compétition.</p>
+  </div>
+
+ </div>
+</section>
+
+<section id="gaming">
+ <div class="gaming">
+  <h2>MY <span>GAMING WORLD</span></h2>
+  <div style="font-size:65px">🎮⚽🔥</div>
+  <p>
+   Welcome to my gaming world!
+   FIFA, Free Fire and Football are my favorite activities.
+   Let's play and have fun!
+  </p>
+ </div>
+</section>
+
+<footer>
+ <p>Created by <span>DARIUSH GAME ZONE</span> ⚡</p>
+ <p>Football | FIFA | Free Fire | Gaming</p>
+</footer>
+
+<script>
+document.querySelectorAll('nav a').forEach(link=>{
+ link.addEventListener('click',()=>{
+  console.log('Welcome to Dariush Game Zone!');
+ });
+});
+</script>
+
+</body>
+</html>
